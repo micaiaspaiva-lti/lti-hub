@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="LTI Hub">
+<title>LTI Hub</title>
+<path d="M0 40H136V72H168V104H200V240H50A50 50 0 0 1 0 190Z" fill="#0164C8"/>
+<rect x="168" y="40" width="32" height="32" fill="#0164C8"/>
+<rect x="202" y="73" width="30" height="30" fill="#103C9B"/>
+<rect x="46" y="96" width="28" height="28" fill="#FFFFFF"/>
+<rect x="84" y="96" width="28" height="28" fill="#FFFFFF"/>
+<rect x="122" y="96" width="28" height="28" fill="#FFFFFF"/>
+<rect x="46" y="134" width="28" height="28" fill="#FFFFFF"/>
+<rect x="84" y="134" width="28" height="28" fill="#19FAFF"/>
+<rect x="122" y="134" width="28" height="28" fill="#FFFFFF"/>
+<rect x="46" y="172" width="28" height="28" fill="#FFFFFF"/>
+<rect x="84" y="172" width="28" height="28" fill="#FFFFFF"/>
+<rect x="122" y="172" width="28" height="28" fill="#FFFFFF"/>
+</svg>

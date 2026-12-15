@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 273" role="img" aria-label="LTI Sign">
+<title>LTI Sign</title>
+<path d="M0 33H295V64H327V95H359V273H56A56 56 0 0 1 0 217Z" fill="#0164C8"/>
+<rect x="331" y="33" width="28" height="31" fill="#0164C8"/>
+<rect x="362" y="65" width="28" height="30" fill="#103C9B"/>
+<rect x="383" y="24" width="17" height="19" fill="#1EAAFF"/>
+<rect x="361" y="0" width="11" height="11" fill="#19FAFF"/>
+<path d="M51 80H81V203H144V235H81A30 30 0 0 1 51 205Z" fill="#FFFFFF"/>
+<rect x="128" y="80" width="123" height="28" fill="#FFFFFF"/>
+<rect x="175" y="80" width="28" height="155" fill="#FFFFFF"/>
+<rect x="267" y="80" width="30" height="155" fill="#FFFFFF"/>
+</svg>
